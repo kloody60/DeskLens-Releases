@@ -1,48 +1,67 @@
 <p align="center"><img src="icon.png" width="128" alt="DeskLens"></p>
 <h1 align="center">DeskLens</h1>
-<p align="center"><b>Your desktop, as a camera.</b><br>Show your screen in Discord, Zoom, Teams, Google Meet or any app that uses a webcam.</p>
+<p align="center"><b>شاشتك صارت كاميرا ويب · Your desktop, as a webcam</b></p>
 
 <p align="center">
-  <a href="https://github.com/kloody60/DeskLens-Releases/releases/latest"><b>⬇ Download the latest version for Windows</b></a>
+  <a href="https://github.com/kloody60/DeskLens-Releases/releases/latest"><b>⬇ تحميل آخر إصدار لويندوز · Download for Windows</b></a>
 </p>
 
-## Features
-- A real camera named **DeskLens**. No OBS needed.
-- **Auto share:** turn on your camera in Discord and your desktop shows up right away.
-- Any screen or window, fully automatic with no buttons to press.
-- Full HD, 2K or 4K at 30 or 60 fps.
-- Smooth and low-latency: a steady frame rhythm and about 40 ms of delay at Full HD.
-- Flip the picture left↔right or rotate it 90°, 180° or 270°.
-- Add your real webcam on top of the screen (rounded box or circle), drag it anywhere and resize it.
-- No admin rights needed. Updates install automatically.
-- 15 languages, including full Arabic (right-to-left) support.
+<p align="center"><img src="screenshots/main-ar.png" alt="DeskLens" width="900"></p>
 
-## How to use
-1. Install and open DeskLens, then pick a screen or window.
-2. In Discord go to **Settings → Voice & Video → Camera** and choose **DeskLens**.
-3. Turn on your camera.
+<div dir="rtl">
 
-> Windows SmartScreen may warn you because the installer is new and not code-signed yet. Click **More info → Run anyway**.
+## وش هو DeskLens؟
+برنامج يحوّل سطح مكتبك إلى **كاميرا ويب حقيقية** باسم **DeskLens**. تقدر تختارها في ديسكورد أو زوم أو تيمز أو Google Meet أو أي برنامج فيه كاميرا، والناس يشوفون شاشتك مباشرة. ما يحتاج OBS ولا أي برنامج ثاني.
+
+## المميزات
+- 🎥 **كاميرا حقيقية** باسم DeskLens، تشتغل مع كل البرامج اللي فيها كاميرا ويب.
+- ⚡ **تلقائي بالكامل:** تفتح البرنامج وتختار الكاميرا في ديسكورد، وشاشتك تطلع على طول.
+- 🖥️ **أي شاشة أو أي نافذة** تبيها.
+- 💎 **جودة Full HD أو 2K أو 4K**، على 30 أو 60 إطار بالثانية.
+- 🚀 **تأخير قليل جداً:** حوالي 50 ملي ثانية على Full HD، ومكتوب تحت كل جودة كم تأخيرها.
+- 🔄 **قلب الصورة** يمين↔يسار، و**تدويرها** 90° أو 180° أو 270°.
+- 🙂 **كاميرتك الشخصية فوق الشاشة:** مربع أو دائرة، تسحبها لأي مكان وتكبّرها أو تصغّرها، والكل يشوفها.
+- 🔒 ما يحتاج صلاحيات مدير، و**يتحدّث لحاله**.
+- 🌍 **15 لغة**، منها العربي كامل من اليمين لليسار.
+
+<p align="center"><img src="screenshots/circle-ar.png" alt="الكاميرا بشكل دائرة" width="900"></p>
+<p align="center"><img src="screenshots/webcam-ar.png" alt="إعدادات الكاميرا والمصدر" width="900"></p>
+
+## طريقة الاستخدام
+1. حمّل البرنامج وثبّته وافتحه، واختر الشاشة أو النافذة.
+2. في ديسكورد: **الإعدادات ← الصوت والفيديو ← الكاميرا ← اختر DeskLens**.
+3. شغّل الكاميرا، وشاشتك تطلع لكل اللي معك.
+
+> ⚠️ ممكن يطلع لك تحذير من ويندوز (SmartScreen) لأن البرنامج جديد. اضغط **مزيد من المعلومات ← تشغيل على أي حال**.
+
+</div>
 
 ---
 
-## بالعربي
-**DeskLens** يحوّل سطح مكتبك إلى كاميرا باسم **DeskLens** تقدر تستخدمها في ديسكورد وأي برنامج فيه كاميرا ويب.
+## English
 
-**[⬇ تحميل آخر إصدار](https://github.com/kloody60/DeskLens-Releases/releases/latest)**
+<p align="center"><img src="screenshots/main-en.png" alt="DeskLens" width="900"></p>
 
-- كاميرا حقيقية باسم **DeskLens**، بدون OBS.
-- تلقائي بالكامل: تفتح البرنامج والكاميرا تعرض شاشتك على طول.
-- جودة Full HD أو 2K أو 4K، على 30 أو 60 إطار.
-- سلس وبدون تأخير يُذكر، حوالي 40 جزء من الثانية على Full HD.
-- قلب الصورة يمين↔يسار، وتدويرها 90° أو 180° أو 270°.
-- إضافة كاميرتك الشخصية فوق الشاشة (مربع أو دائرة)، تحركها وتكبّرها مثل ما تبي.
-- ما يحتاج صلاحيات مدير، ويتحدّث لحاله، ويدعم 15 لغة منها العربي.
+**DeskLens** turns your desktop into a **real webcam** named **DeskLens**. Pick it in Discord, Zoom, Teams, Google Meet or any app that uses a camera, and everyone sees your screen live. No OBS needed.
 
-**طريقة الاستخدام:**
+### Features
+- 🎥 A real camera named **DeskLens** that works in every app with a webcam.
+- ⚡ **Fully automatic:** open DeskLens, choose the camera in Discord, and your screen shows up right away.
+- 🖥️ Any screen or any window.
+- 💎 **Full HD, 2K or 4K** at 30 or 60 fps.
+- 🚀 **Low latency:** about 50 ms at Full HD, and every quality shows its own delay.
+- 🔄 **Flip** left↔right or **rotate** 90°, 180° or 270°.
+- 🙂 **Your webcam on top of the screen:** rounded box or circle, drag it anywhere and resize it. Viewers see it too.
+- 🔒 No admin rights needed, and **updates install automatically**.
+- 🌍 **15 languages**, including full right-to-left Arabic.
 
-1. ثبّت البرنامج وافتحه، واختر الشاشة.
-2. في ديسكورد: الإعدادات ← الصوت والفيديو ← الكاميرا ← اختر **DeskLens**.
-3. شغّل الكاميرا، ويطلع سطح مكتبك على طول.
+<p align="center"><img src="screenshots/webcam-en.png" alt="Webcam and source settings" width="900"></p>
 
-> ممكن يطلع لك تحذير من ويندوز (SmartScreen) لأن البرنامج جديد. اضغط **مزيد من المعلومات ← تشغيل على أي حال**.
+### How to use
+1. Download, install and open DeskLens, then pick a screen or window.
+2. In Discord go to **Settings → Voice & Video → Camera** and choose **DeskLens**.
+3. Turn on your camera.
+
+> ⚠️ Windows SmartScreen may warn you because the installer is new and not code-signed yet. Click **More info → Run anyway**.
+
+<p align="center"><a href="https://github.com/kloody60/DeskLens-Releases/releases/latest"><b>⬇ Download DeskLens</b></a></p>
