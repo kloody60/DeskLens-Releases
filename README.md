@@ -16,8 +16,9 @@
 ## المميزات
 - 🎥 **كاميرا حقيقية** باسم DeskLens، تشتغل مع كل البرامج اللي فيها كاميرا ويب.
 - ⚡ **تلقائي بالكامل:** تفتح البرنامج وتختار الكاميرا في ديسكورد، وشاشتك تطلع على طول.
-- 🖥️ **أي شاشة أو أي نافذة** تبيها.
-- 💎 **جودة Full HD أو 2K أو 4K**، على 30 أو 60 إطار بالثانية.
+- 🖥️ **أي شاشة أو أي نافذة** تبيها، أو **أكثر من شاشة بنفس الوقت** (لين 4).
+- ✋ **ترتيب حر للشاشات:** تسحب كل شاشة لأي مكان، وتمطها من أطرافها، وتكبّرها وتصغّرها، ودبل كليك يخليها تملأ الإطار.
+- 💎 **جودة Full HD أو 2K أو 4K**، على 15 أو 30 أو 60 إطار بالثانية.
 - 🚀 **تأخير قليل جداً:** حوالي 50 ملي ثانية على Full HD، ومكتوب تحت كل جودة كم تأخيرها.
 - 🔄 **قلب الصورة** يمين↔يسار، و**تدويرها** 90° أو 180° أو 270°.
 - 🙂 **كاميرتك الشخصية فوق الشاشة:** مربع أو دائرة، تسحبها لأي مكان وتكبّرها أو تصغّرها، والكل يشوفها.
@@ -47,8 +48,9 @@
 ### Features
 - 🎥 A real camera named **DeskLens** that works in every app with a webcam.
 - ⚡ **Fully automatic:** open DeskLens, choose the camera in Discord, and your screen shows up right away.
-- 🖥️ Any screen or any window.
-- 💎 **Full HD, 2K or 4K** at 30 or 60 fps.
+- 🖥️ Any screen or any window, or **several screens at once** (up to 4).
+- ✋ **Free layout:** drag each screen anywhere, stretch it from its edges, resize it, and double-click to fill the picture.
+- 💎 **Full HD, 2K or 4K** at 15, 30 or 60 fps.
 - 🚀 **Low latency:** about 50 ms at Full HD, and every quality shows its own delay.
 - 🔄 **Flip** left↔right or **rotate** 90°, 180° or 270°.
 - 🙂 **Your webcam on top of the screen:** rounded box or circle, drag it anywhere and resize it. Viewers see it too.
