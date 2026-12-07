@@ -22,7 +22,7 @@
 - 🚀 **تأخير قليل جداً:** حوالي 50 ملي ثانية على Full HD، ومكتوب تحت كل جودة كم تأخيرها.
 - 🔄 **قلب الصورة** يمين↔يسار، و**تدويرها** 90° أو 180° أو 270°.
 - 🙂 **كاميرتك الشخصية فوق الشاشة:** مربع أو دائرة، تسحبها لأي مكان وتكبّرها أو تصغّرها، والكل يشوفها.
-- 🔒 ما يحتاج صلاحيات مدير، و**يتحدّث لحاله**.
+- 🔒 ما يحتاج صلاحيات مدير، و**يتحدّث لحاله** بدون ما يقطع مكالمتك.
 - 🌍 **15 لغة**، منها العربي كامل من اليمين لليسار.
 
 <p align="center"><img src="screenshots/circle-ar.png" alt="الكاميرا بشكل دائرة" width="900"></p>
@@ -34,6 +34,12 @@
 3. شغّل الكاميرا، وشاشتك تطلع لكل اللي معك.
 
 > ⚠️ ممكن يطلع لك تحذير من ويندوز (SmartScreen) لأن البرنامج جديد. اضغط **مزيد من المعلومات ← تشغيل على أي حال**.
+
+## روابط
+- [دليل الاستخدام الكامل وحل المشاكل](docs/USER_GUIDE.md)
+- [الخصوصية](PRIVACY.md): كل شيء يصير على جهازك.
+- [سجل التغييرات](CHANGELOG.md)
+- [الترخيص](LICENSE): مجاني للاستخدام والمشاركة، بدون تعديل أو بيع.
 
 </div>
 
@@ -54,7 +60,7 @@
 - 🚀 **Low latency:** about 50 ms at Full HD, and every quality shows its own delay.
 - 🔄 **Flip** left↔right or **rotate** 90°, 180° or 270°.
 - 🙂 **Your webcam on top of the screen:** rounded box or circle, drag it anywhere and resize it. Viewers see it too.
-- 🔒 No admin rights needed, and **updates install automatically**.
+- 🔒 No admin rights needed, and **updates install automatically** without cutting your call.
 - 🌍 **15 languages**, including full right-to-left Arabic.
 
 <p align="center"><img src="screenshots/webcam-en.png" alt="Webcam and source settings" width="900"></p>
@@ -65,5 +71,11 @@
 3. Turn on your camera.
 
 > ⚠️ Windows SmartScreen may warn you because the installer is new and not code-signed yet. Click **More info → Run anyway**.
+
+### Links
+- [Full user guide and troubleshooting](docs/USER_GUIDE.md#user-guide-english)
+- [Privacy](PRIVACY.md): everything stays on your PC.
+- [Changelog](CHANGELOG.md)
+- [License](LICENSE): free to use and share, no modifying or selling. [Third-party notices](THIRD_PARTY_NOTICES.md).
 
 <p align="center"><a href="https://github.com/kloody60/DeskLens-Releases/releases/latest"><b>⬇ Download DeskLens</b></a></p>
