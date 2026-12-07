@@ -2,6 +2,11 @@
 
 All notable changes to DeskLens. Versions follow `major.minor.patch`.
 
+## 1.0.10
+
+- Faster start: the camera shows your screen about twice as fast after DeskLens opens. The screen thumbnails in the picker load alongside instead of holding up the camera.
+- DeskLens no longer falls back to your first screen when the screen or window you picked is missing at start. The camera stays black and asks you to pick again. Only a brand-new install starts on the first screen by itself.
+- Several screens: a small screen sitting inside a bigger one is never hidden behind it any more. Clicking the big one keeps the small one on top.
 ## 1.0.9
 
 - Updates no longer restart DeskLens in the middle of a call. If an app is using the DeskLens camera, the downloaded update waits until the camera is free (or until you quit DeskLens).
