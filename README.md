@@ -21,7 +21,7 @@
 - 💎 **جودة Full HD أو 2K أو 4K**، على 15 أو 30 أو 60 إطار بالثانية.
 - 🚀 **تأخير قليل جداً:** حوالي 50 ملي ثانية على Full HD، ومكتوب تحت كل جودة كم تأخيرها.
 - 🔄 **قلب الصورة** يمين↔يسار، و**تدويرها** 90° أو 180° أو 270°.
-- 🙂 **كاميرتك الشخصية فوق الشاشة:** مربع أو دائرة، تسحبها لأي مكان وتكبّرها أو تصغّرها، والكل يشوفها.
+- 🙂 **كاميرتك الشخصية فوق الشاشة:** خمسة أشكال تسحبها وتمطها وتكبّرها وتلفها، ومعها تأثيرات مثل NVIDIA Broadcast: ضبابية الخلفية أو إزالتها أو تغييرها بصورة، وتتبّع الوجه، والسطوع والألوان. كله على جهازك، والكل يشوفها.
 - 🔒 ما يحتاج صلاحيات مدير، و**يتحدّث لحاله** بدون ما يقطع مكالمتك.
 - 🌍 **15 لغة**، منها العربي كامل من اليمين لليسار.
 
@@ -59,7 +59,7 @@
 - 💎 **Full HD, 2K or 4K** at 15, 30 or 60 fps.
 - 🚀 **Low latency:** about 50 ms at Full HD, and every quality shows its own delay.
 - 🔄 **Flip** left↔right or **rotate** 90°, 180° or 270°.
-- 🙂 **Your webcam on top of the screen:** rounded box or circle, drag it anywhere and resize it. Viewers see it too.
+- 🙂 **Your webcam on top of the screen:** five shapes you can drag, stretch, resize and turn, plus effects like NVIDIA Broadcast: blur, remove or replace the background, face tracking, brightness and colors. All on your PC, and viewers see it too.
 - 🔒 No admin rights needed, and **updates install automatically** without cutting your call.
 - 🌍 **15 languages**, including full right-to-left Arabic.
 

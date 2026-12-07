@@ -2,6 +2,15 @@
 
 All notable changes to DeskLens. Versions follow `major.minor.patch`.
 
+## 1.0.11
+
+- Webcam effects, like NVIDIA Broadcast: blur the background, remove it (only you show, with an optional white outline), or replace it with a picture of your own.
+- Face tracking: the webcam zooms in and follows your face as you move.
+- Brightness, contrast and saturation sliders for the webcam.
+- New webcam shapes: hexagon, heart, and no frame (with background removal, only you float over the screen).
+- Edit the webcam on the preview like the screens: pull an edge to stretch it (a circle becomes an oval), a corner to resize it, and the round handle above it to turn it (hold Shift for 15° steps). Double-click puts it back straight in its own shape. It can now be as small as 5% or as wide as the whole picture.
+- All of it runs on your PC. Nothing is downloaded or sent.
+
 ## 1.0.10
 
 - Faster start: the camera shows your screen about twice as fast after DeskLens opens. The screen thumbnails in the picker load alongside instead of holding up the camera.

@@ -55,8 +55,14 @@ DeskLens يضيف لويندوز كاميرا ويب اسمها **DeskLens**، �
 
 ## كاميرتك فوق الشاشة
 - فعّل **كاميرتك الشخصية** واختر كاميرتك من القائمة.
-- الشكل: **مستطيل** أو **دائرة**.
-- اسحبها على المعاينة لأي مكان، وعجلة الماوس تكبّرها وتصغّرها. اللي يشوفونك يشوفونها بنفس المكان.
+- الشكل: **مستطيل** أو **دائرة** أو **سداسي** أو **قلب** أو **بدون إطار**.
+- في المعاينة: اسحبها لأي مكان، واسحب طرف عشان تمطها، وزاوية عشان تكبّرها أو تصغّرها بنفس شكلها، والدائرة اللي فوقها عشان تلفها (Shift يلفها 15° كل مرة). عجلة الماوس تكبّر وتصغّر، وضغطتين ترجعها مستقيمة. اللي يشوفونك يشوفونها بنفس المكان.
+
+### تأثيرات الكاميرا
+- **الخلفية:** بدون، أو ضبابية تتحكم بقوتها، أو إزالة تطلع فيها أنت بس (مع إطار أبيض تقدر تشيله)، أو صورة تختارها من جهازك.
+- **تتبّع الوجه:** الكاميرا تقرّب على وجهك وتلحقك وأنت تتحرك.
+- **السطوع والتباين والتشبع**، وزر يرجّعها مثل ما كانت.
+- كله يشتغل على جهازك، وما ينزّل ولا يرسل شي.
 
 ## الإعدادات (رمز الترس)
 - **اللغة:** تلقائي حسب ويندوز، أو اختر من 15 لغة.
@@ -142,8 +148,14 @@ Layout editing is available while the picture is not flipped or rotated.
 
 ## Webcam overlay
 - Turn on **Webcam** and pick your camera.
-- Shape: rounded box or circle.
-- Drag it on the preview and use the mouse wheel to resize. Viewers see it in the same spot.
+- Shape: **rounded box**, **circle**, **hexagon**, **heart** or **no frame**.
+- On the preview: drag it anywhere, pull an edge to stretch it, a corner to resize it in the same shape, and the round handle above it to turn it (Shift = 15° steps). The mouse wheel resizes it, and a double-click puts it back straight. Viewers see it in the same spot.
+
+### Webcam effects
+- **Background:** none, blur (with a strength slider), remove (only you show, with an optional white outline), or a picture of your own.
+- **Face tracking:** the webcam zooms in and follows your face as you move.
+- **Brightness, contrast and saturation**, with a reset button.
+- All of it runs on your PC. Nothing is downloaded or sent.
 
 ## Settings (gear icon)
 - **Language:** automatic (follows Windows) or one of 15 languages.
